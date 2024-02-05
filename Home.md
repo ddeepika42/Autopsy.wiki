@@ -27,6 +27,9 @@ Make these selections:
 -Expand the containers to see the Images and "Deleted Files", as shown below.
 ![image](https://github.com/ddeepika42/Autopsy/assets/59677495/9edfd5fa-08b9-4902-b22e-dfb8e455cb3d)
 
+-Find the image of a mother rhinoceros and her child. That's the flag.
+![image](https://github.com/ddeepika42/Autopsy/assets/59677495/05c004d4-2ea7-4960-ae81-caf410adbbf6)
+
 ## Examining Deleted Files
 ![image](https://github.com/ddeepika42/Autopsy/assets/59677495/9f0f007b-b932-452c-8155-f67fdbc8575c)
 
