@@ -41,5 +41,11 @@ In the top right pane, scroll to the right. Click "MIME Type", outlined in red i
 ## Reading the Diary
 The "application/msword" file is a diary. Read through it and find the flag below.
 
-The missing hard drive is the file name which is **"Mississippi River"**
+Find the location of the missing hard drive. That's the flag --> **"Mississippi River"**
+
+Find the location of the missing hard drive. That's the flag --> Unalloc_4_279040_259506176
+![image](https://github.com/ddeepika42/Autopsy/assets/59677495/4ec106d0-2d98-4e0b-9372-388aaf315271)
+
+
+
 
